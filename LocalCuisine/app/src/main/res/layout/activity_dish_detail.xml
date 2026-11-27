@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Projet : Cuisine
+  Fichier : activity_dish_detail.xml
+  Description : Fiche d'un plat (TableLayout d'informations, quantite, favoris, panier)
+  Responsable(s) :
+  - Abdechchafik Mohamed
+  - El Haddadi Hiba
+  - Serrar Sara
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_m">
+
+        <ImageView
+            android:id="@+id/imgDetail"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:contentDescription="@string/cd_dish"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_dish_placeholder" />
+
+        <TextView
+            android:id="@+id/tvDetailName"
+            style="@style/Cuisine.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_s" />
+
+        <RatingBar
+            android:id="@+id/ratingDetail"
+            style="?android:attr/ratingBarStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:isIndicator="true"
+            android:numStars="5"
+            android:stepSize="0.1" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_s"
+            android:stretchColumns="1">
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:text="@string/label_cook"
+                    android:textStyle="bold" />
+                <TextView android:id="@+id/tvDetailCook" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:text="@string/label_category"
+                    android:textStyle="bold" />
+                <TextView android:id="@+id/tvDetailCategory" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:text="@string/label_price"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tvDetailPrice"
+                    android:textColor="@color/primary"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:text="@string/label_allergens"
+                    android:textStyle="bold" />
+                <TextView android:id="@+id/tvDetailAllergens" />
+            </TableRow>
+        </TableLayout>
+
+        <TextView
+            android:id="@+id/tvDetailDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_s"
+            android:textColor="@color/text_secondary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_m"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/detail_quantity"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnMinus"
+                style="@style/Widget.Cuisine.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_minus" />
+
+            <TextView
+                android:id="@+id/tvQty"
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnPlus"
+                style="@style/Widget.Cuisine.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_plus" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/chkFavorite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_s"
+            android:text="@string/chk_favorite" />
+
+        <Button
+            android:id="@+id/btnAddCart"
+            style="@style/Widget.Cuisine.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_s"
+            android:text="@string/btn_add_cart" />
+
+        <Button
+            android:id="@+id/btnViewCart"
+            style="@style/Widget.Cuisine.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_s"
+            android:text="@string/btn_view_cart" />
+    </LinearLayout>
+</ScrollView>

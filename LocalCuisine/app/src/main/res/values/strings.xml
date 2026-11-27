@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">LocalCuisine</string>
+
+    <!-- Login -->
+    <string name="login_title">LocalCuisine</string>
+    <string name="login_subtitle">Plats faits maison près de chez vous</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe (min. 5 caractères)</string>
+    <string name="role_client">Client</string>
+    <string name="role_cook">Cuisinier</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="err_email">Adresse e-mail invalide</string>
+    <string name="err_password">Le mot de passe doit contenir au moins 5 caractères</string>
+    <string name="welcome">Bienvenue, %1$s</string>
+
+    <!-- Main / Catalogue -->
+    <string name="main_title">Catalogue</string>
+    <string name="hint_search">Rechercher un plat ou un cuisinier…</string>
+    <string name="btn_profile">Profil</string>
+    <string name="all_categories">Toutes les catégories</string>
+    <string name="empty_list">Aucun plat trouvé</string>
+    <string name="cook_category">Par %1$s • %2$s</string>
+    <string name="price_format">%1$.2f DH</string>
+    <string name="distance_format">%1$.1f km</string>
+    <string name="cd_dish">Photo du plat</string>
+    <string name="offline_banner">Mode hors ligne — données locales affichées</string>
+
+    <!-- Menus -->
+    <string name="menu_nearby">Proche</string>
+    <string name="menu_favorites">Favoris</string>
+    <string name="menu_cart">Panier</string>
+    <string name="menu_about">À propos</string>
+    <string name="menu_orders">Mes commandes</string>
+    <string name="menu_new_dish">Nouveau plat</string>
+    <string name="menu_logout">Se déconnecter</string>
+    <string name="about_title">À propos de LocalCuisine</string>
+    <string name="about_msg">Application Android de mise en relation avec des cuisiniers locaux pour commander des plats faits maison.</string>
+    <string name="dlg_logout_title">Déconnexion</string>
+    <string name="dlg_logout_msg">Voulez-vous vraiment vous déconnecter ?</string>
+
+    <!-- Dish Detail -->
+    <string name="dish_not_found">Plat introuvable</string>
+    <string name="label_cook">Cuisinier :</string>
+    <string name="label_category">Catégorie :</string>
+    <string name="label_price">Prix :</string>
+    <string name="label_allergens">Allergènes :</string>
+    <string name="detail_quantity">Quantité</string>
+    <string name="btn_minus">-</string>
+    <string name="btn_plus">+</string>
+    <string name="chk_favorite">Ajouter aux favoris</string>
+    <string name="fav_added">Ajouté aux favoris</string>
+    <string name="fav_removed">Retiré des favoris</string>
+    <string name="btn_add_cart">Ajouter au panier</string>
+    <string name="btn_view_cart">Voir le panier</string>
+    <string name="added_cart">%1$d × %2$s ajouté(s) au panier</string>
+    <string name="cart_last_added">Dernier ajout : %1$s (×%2$d)</string>
+
+    <!-- Cart -->
+    <string name="cart_empty">Votre panier est vide</string>
+    <string name="cart_total">Total : %1$.2f DH</string>
+    <string name="cart_line_detail">%1$.2f DH × %2$d</string>
+    <string name="btn_clear">Vider</string>
+    <string name="btn_order">Commander</string>
+    <string name="btn_delete">Suppr.</string>
+    <string name="cart_clear_msg">Voulez-vous vider tout le panier ?</string>
+    <string name="order_created">Commande #%1$d enregistrée avec succès</string>
+
+    <!-- Checkout -->
+    <string name="mode_pickup">Retrait</string>
+    <string name="mode_delivery">Livraison</string>
+    <string name="hint_address">Adresse de livraison</string>
+    <string name="slot_label">Créneau souhaité</string>
+    <string name="btn_date">Choisir la date</string>
+    <string name="btn_time">Choisir l'heure</string>
+    <string name="date_not_set">Date et heure non sélectionnées</string>
+    <string name="btn_confirm">Confirmer la commande</string>
+    <string name="err_address">Veuillez saisir une adresse de livraison</string>
+    <string name="err_date">Veuillez sélectionner une date et une heure</string>
+    <string name="confirm_order_title">Confirmer la commande</string>
+    <string name="confirm_order_msg">Valider cette commande d'un montant de %1$.2f DH ?</string>
+
+    <!-- Favorites -->
+    <string name="fav_empty">Aucun plat favori</string>
+    <string name="btn_remove">Retirer</string>
+
+    <!-- Nearby -->
+    <string name="nearby_position">Position actuelle : %1$.4f, %2$.4f</string>
+    <string name="nearby_radius">Rayon de recherche : %1$d km</string>
+    <string name="nearby_count">%1$d plat(s) trouvé(s) dans ce rayon</string>
+
+    <!-- Orders -->
+    <string name="orders_empty">Aucune commande enregistrée</string>
+    <string name="filter_all">Tous les statuts</string>
+    <string name="order_line">Commande #%1$d</string>
+    <string name="order_info">%1$.2f DH • %2$s</string>
+    <string name="order_status">Statut : %1$s</string>
+    <string name="order_status_changed">Statut mis à jour : %1$s</string>
+
+    <!-- Cook / EditDish -->
+    <string name="btn_photo">Prendre une photo</string>
+    <string name="photo_later">La prise de photo sera activée prochainement</string>
+    <string name="hint_dish_name">Nom du plat</string>
+    <string name="hint_price">Prix (DH)</string>
+    <string name="hint_description">Description du plat</string>
+    <string name="btn_publish">Publier le plat</string>
+    <string name="err_required">Ce champ est obligatoire</string>
+    <string name="err_price">Veuillez saisir un prix valide supérieur à 0</string>
+    <string name="dish_published">Plat « %1$s » publié avec succès</string>
+
+    <!-- Common -->
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="ok">OK</string>
+</resources>

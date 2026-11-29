@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/color_background" android:gravity="center_vertical"
+    android:orientation="vertical" android:padding="@dimen/spacing_large">
+    <TextView android:id="@+id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/app_name" android:textSize="36sp" android:textColor="@color/color_primary" android:textStyle="bold" />
+    <TextView android:id="@+id/tv_tagline" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/login_tagline" android:textSize="14sp" android:textColor="@color/color_text_muted" />
+    <EditText android:id="@+id/et_email" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_small" android:background="@drawable/bg_card" android:hint="@string/login_email_hint"
+        android:inputType="textEmailAddress" android:minHeight="48dp" android:padding="12dp" />
+    <EditText android:id="@+id/et_password" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_small" android:background="@drawable/bg_card" android:hint="@string/login_password_hint"
+        android:inputType="textPassword" android:minHeight="48dp" android:padding="12dp" />
+    <TextView android:id="@+id/tv_error" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="" android:textSize="13sp" android:textColor="@color/color_error" android:layout_marginTop="8dp" android:visibility="gone"/>
+    <ProgressBar android:id="@+id/pb_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:visibility="gone"/>
+    <Button android:id="@+id/btn_login" android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_marginTop="@dimen/spacing_medium" android:text="@string/login_button" android:textAllCaps="false"
+        app:backgroundTint="@color/color_primary" app:cornerRadius="14dp" />
+    <Button android:id="@+id/btn_demo" android:layout_width="match_parent" android:layout_height="48dp"
+        android:layout_marginTop="@dimen/spacing_small" android:text="@string/login_demo" android:textAllCaps="false"
+        android:textColor="@color/color_primary" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+</LinearLayout>

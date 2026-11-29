@@ -71,13 +71,13 @@
     <string name="hint_address">Adresse de livraison</string>
     <string name="slot_label">Créneau souhaité</string>
     <string name="btn_date">Choisir la date</string>
-    <string name="btn_time">Choisir l'heure</string>
+    <string name="btn_time">Choisir heure</string>
     <string name="date_not_set">Date et heure non sélectionnées</string>
     <string name="btn_confirm">Confirmer la commande</string>
     <string name="err_address">Veuillez saisir une adresse de livraison</string>
     <string name="err_date">Veuillez sélectionner une date et une heure</string>
     <string name="confirm_order_title">Confirmer la commande</string>
-    <string name="confirm_order_msg">Valider cette commande d'un montant de %1$.2f DH ?</string>
+    <string name="confirm_order_msg">Valider cette commande d_un montant de %1.2f DH ?</string>
 
     <!-- Favorites -->
     <string name="fav_empty">Aucun plat favori</string>
